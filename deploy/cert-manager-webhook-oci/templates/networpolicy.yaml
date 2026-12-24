@@ -109,6 +109,7 @@ spec:
   podSelector:
     matchLabels:
       app: {{ include "cert-manager-webhook-oci.name" . }}
+      release: {{ .Release.Name }}
   policyTypes:
     - Egress
   egress:
